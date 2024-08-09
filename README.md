@@ -18,4 +18,11 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=srijansam&icon=0&color=0)](https://visitcount.itsvg.in)
 
+
+### ✍ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+
+<!--Snake-->
+![snake svg](https://github.com/Sajansharma0017/Sajansharma0017/blob/main/github-contribution-grid-snake.svg)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
